@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>uru</title>
+    <link rel="icon" href="assets/uru.jpg" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Metal+Mania&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container navbar-inner">
+        <a href="#hero" class="logo">uru</a>
+        <div class="nav-right">
+          <ul class="nav-links">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#beats">Beats</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+          <button
+            id="theme-toggle"
+            class="theme-toggle"
+            title="Alternar Tema"
+          ></button>
+
+          <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header id="hero" class="full-screen section-hero">
+      <div class="container hero-grid">
+        <div class="hero-mosaic">
+          <img src="assets/hero1.jpg" alt="Estúdio 1" />
+          <img src="assets/hero2.jpg" alt="Estúdio 2" />
+          <img src="assets/hero3.jpg" alt="Estúdio 3" />
+          <img src="assets/hero4.jpg" alt="Estúdio 4" />
+        </div>
+        <div class="hero-text-area">
+          <h1>Olá, tudo bem?</h1>
+          <p>
+            Prazer, sou o Uru! Beatmaker baiano focado em colaborar com artistas
+            independentes na construção de músicas autêncicas e gostosas.
+          </p>
+          <div class="hero-btns-group">
+            <a href="#beats" class="btn-outline">Ouvir Beats</a>
+            <a href="#servicos" class="btn-outline">Serviços</a>
+            <a href="#contato" class="btn-outline">Contato</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="sobre" class="full-screen section-padding">
+      <div class="container sobre-grid">
+        <div class="sobre-text-block">
+          <h2>Sobre</h2>
+          <p>
+            Sou um beatmaker que passou alguns anos morando em são paulo, onde
+            absorvi muito da cena musical local, encorporando à minha identidade
+            artística muita coisa do labirinto musical que é
+          </p>
+          <br />
+          <p>
+            Aplico a lógica de algoritmos na arquitetura dos meus beats,
+            garantindo produções limpas e potentes.
+          </p>
+        </div>
+        <div class="sobre-img-block">
+          <img src="assets/uru.jpg" alt="Icaro Tannus" />
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="full-screen bg-gray section-padding">
+      <div class="container">
+        <h2 class="section-title">Serviços</h2>
+        <div class="services-carousel-wrapper">
+          <div class="services-carousel-nav">
+            <button id="servicePrevBtn" class="nav-arrow">←</button>
+            <button id="serviceNextBtn" class="nav-arrow">→</button>
+          </div>
+          <div class="services-carousel-mask">
+            <div id="servicesCarouselTrack" class="services-carousel-track">
+              <div class="service-card">
+                <div class="service-card-photo">
+                  <img src="assets/hero1.jpg" alt="Catálogo de Beats" />
+                </div>
+                <div class="service-card-info">
+                  <h3>Catálogo de Beats</h3>
+                  <p>
+                    Biblioteca de instrumentais prontos para você usar e criar suas músicas de forma rápida e fácil.
+                  </p>
+                  <span class="service-duration"
+                    >Licença Para Uso Exclusivo · Entrega Imediata</span
+                  >
+                  <div class="service-card-action">
+                    <span class="service-price">R$ 100</span>
+                    <a href="#contato" class="btn-service">Solicitar</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-card">
+                <div class="service-card-photo">
+                  <img src="assets/hero2.jpg" alt="Beats por Encomenda" />
+                </div>
+                <div class="service-card-info">
+                  <h3>Beats por Encomenda</h3>
+                  <p>
+                    Produção personalizada de acordo com a sua visão artística, identidade sonora e referências musicais.
+                  </p>
+                  <span class="service-duration"
+                    >Licença Para Uso Exclusivo · Entrega em até 7 dias</span
+                  >
+                  <div class="service-card-action">
+                    <span class="service-price">R$ 250</span>
+                    <a href="#contato" class="btn-service">Solicitar</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-card">
+                <div class="service-card-photo">
+                  <img src="assets/hero3.jpg" alt="Co-Produção Executiva" />
+                </div>
+                <div class="service-card-info">
+                  <h3>Laboratório </h3>
+                  <p>
+                    A gente trabalha em quantos encontros (presenciais ou online) forem necessários, construindo o conceito e os beats do seu projeto.
+                  <span class="service-duration"
+                    >Colaboração para EPs de 4 à 6 faixas · Composição em conjuto</span
+                  >
+                  <div class="service-card-action">
+                    <span class="service-price">R$ 800</span>
+                    <a href="#contato" class="btn-service">Solicitar</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beats" class="full-screen section-padding">
+      <div class="container beats-section-container">
+        <div class="beats-nav">
+          <h2>Beats</h2>
+          <div class="carousel-nav">
+            <button id="prevBtn" class="nav-arrow">←</button>
+            <button id="nextBtn" class="nav-arrow">→</button>
+          </div>
+        </div>
+        <div class="carousel-mask">
+          <div id="carouselTrack" class="carousel-track">
+            <div class="beat-item" data-src="assets/beat1.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero1.jpg" alt="Midnight Logic" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 1</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>Am</span><span>140 BPM</span><span>Trap</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="beat-item" data-src="assets/beat2.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero2.jpg" alt="Algo-Rhythm" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 2</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>Cm</span><span>95 BPM</span><span>Boom Bap</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="beat-item" data-src="assets/beat3.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero3.jpg" alt="Data Bass" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 3</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>G#</span><span>145 BPM</span><span>Trap</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="beat-item" data-src="assets/beat4.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero4.jpg" alt="Neural Drift" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 4</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>Dm</span><span>130 BPM</span><span>Drill</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="beat-item" data-src="assets/beat5.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero1.jpg" alt="Binary Sunset" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 5</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>F#m</span><span>85 BPM</span><span>Lo-Fi</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="beat-item" data-src="assets/beat6.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero2.jpg" alt="Stack Overflow" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 6</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>Bm</span><span>150 BPM</span><span>Trap</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="beat-item" data-src="assets/beat7.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero3.jpg" alt="Dark Mode" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 7</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>Em</span><span>120 BPM</span><span>Boom Bap</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="beat-item" data-src="assets/beat8.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero4.jpg" alt="Kernel Panic" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 8</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>C#m</span><span>160 BPM</span><span>Drill</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="beat-item" data-src="assets/beat9.mp3">
+              <div class="beat-cover">
+                <img src="assets/hero1.jpg" alt="Cold Boot" />
+                <button class="beat-play-btn" onclick="playBeat(this)">
+                  <span class="play-icon">▶</span>
+                </button>
+              </div>
+              <div class="beat-body">
+                <div class="beat-header">
+                  <h3>Beat 9</h3>
+                  <a href="#" class="btn-buy">Comprar</a>
+                </div>
+                <div class="beat-tags">
+                  <span>Gm</span><span>90 BPM</span><span>Lo-Fi</span>
+                </div>
+                <div class="beat-player">
+                  <span class="beat-time current">0:00</span>
+                  <div class="beat-progress-bar">
+                    <div class="beat-progress-fill"></div>
+                  </div>
+                  <span class="beat-time duration">0:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contact-full-wrapper">
+      <div class="contact-main-body">
+        <div class="container">
+          <div class="contact-grid-main">
+            <div class="contact-photo-box">
+              <img src="assets/uru.jpg" alt="URU" />
+            </div>
+            <div class="contact-info-box">
+              <h2>E aí, vamos trocar uma ideia? </h2>
+              <p>
+                Me chama por onde for melhor pra você e vamos trabalhar juntos! A gente marca uma chamada de video ou, Se você estiver em Salvador, podemos trocar essa ideia com um café ou uma cerveja.
+              </p>
+              <div class="contact-buttons">
+                <a
+                  href="https://wa.me/5511960680122"
+                  class="btn-contact"
+                  target="_blank"
+                  >WhatsApp</a
+                >
+                <a
+                  href="https://instagram.com/icarotannus"
+                  class="btn-contact"
+                  target="_blank"
+                  >Instagram</a
+                >
+                <a
+                  href="/cdn-cgi/l/email-protection#12717d7c6673667d527b7173607d66737c7c67613c717d7f"
+                  class="btn-contact"
+                  >E-mail</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer-bar">
+        <div class="container footer-flex">
+          <p>&copy; 2026 Icaro Tannus. Todos os direitos reservados.</p>
+          <p class="tech">
+            Desenvolvido com <span>HTML</span>, <span>CSS</span> e
+            <span>JavaScript</span>
+          </p>
+        </div>
+      </footer>
+    </section>
+
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
